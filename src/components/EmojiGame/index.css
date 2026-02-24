@@ -1,0 +1,12 @@
+/* Write your code here. */
+.app-container {
+  background-color: #9796f0;
+  min-height: 100vh;
+  font-family: Roboto;
+}
+
+.emoji-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+}

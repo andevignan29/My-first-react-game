@@ -1,0 +1,7 @@
+/* Write your code here. */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: #ffffff33;
+  padding: 10px;
+}
